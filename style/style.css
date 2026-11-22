@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.container{
+    border: 2px solid;
+    width: 700px;
+    min-height: 350px;
+
+    display: flex;
+    justify-content: center;
+
+    padding-top: 20px;
+    
+}
