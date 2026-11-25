@@ -1,28 +1,98 @@
 *{
-    margin: 0;
     padding: 0;
+    margin: 0;
     box-sizing: border-box;
 }
 
 body{
-    min-height: 100vh;
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    flex-direction: column;
+    font-family: sans-serif;
+    font-weight: bold;
+    min-height: 100vh;
+    padding-bottom: 200px;
+
+    background-color: #e5e5e5;
 }
 
 .container{
-    border: 2px solid;
-    width: 700px;
-    min-height: 350px;
-
+    border-radius: 20px;
     display: flex;
-    justify-content: center;
-    align-items: center;
     flex-direction: column;
-
-    padding-top: 20px;
-    padding-bottom: 200px;
+    align-items: center;
+    min-height: 150px;
+    max-height: 300px;
+    width: 500px;
+    overflow: auto;
+    background-color: white;
+    font-weight: bold;
+    font-family: sans-serif;
 }
 
+form{
+    
+    padding-top: 10px;
+}
+
+#task-list{
+    list-style: none;
+    max-height: 300px;
+    overflow-y: auto;
+    width: 60%;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 10px;
+    border-bottom: 1px solid #e5e5e5;
+    text-align: left;
+}
+
+.task-actions {
+    display: flex;
+    gap: 6px;
+}
+
+/* Visual quando a tarefa é concluída */
+.task-item.concluida .task-text {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.btn-complete,
+.btn-delete {
+    cursor: pointer;
+    padding: 4px 8px;
+    border: none;
+    border-radius: 4px;
+}
+
+.btn-complete {
+    background-color: #2e7d32;
+    color: #fff;
+}
+
+.btn-delete {
+    background-color: #c62828;
+    color: #fff;
+}
+
+input{
+    outline: none;
+    height: 30px; 
+}
+
+#btn-add{
+    cursor: pointer;
+    border: none;
+    height: 30px;
+    width: 70px;
+    border-radius: 5px;
+    background-color: #114c9f;
+    color: #fff;
+}
