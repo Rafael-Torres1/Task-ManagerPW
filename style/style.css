@@ -13,7 +13,6 @@ body{
     font-weight: bold;
     min-height: 100vh;
     padding-bottom: 200px;
-
     background-color: #e5e5e5;
 }
 
@@ -29,10 +28,10 @@ body{
     background-color: white;
     font-weight: bold;
     font-family: sans-serif;
+    box-shadow: 6px 3px 20px;
 }
 
 form{
-    
     padding-top: 10px;
 }
 
@@ -61,7 +60,7 @@ form{
 /* Visual quando a tarefa é concluída */
 .task-item.concluida .task-text {
     text-decoration: line-through;
-    opacity: 0.6;
+    opacity: 0.6;   
 }
 
 .btn-complete,
